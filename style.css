@@ -1,0 +1,109 @@
+body {
+  background: orange;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px 0;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #218838;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+thead {
+  background: #f1f1f1;
+}
+
+.acao button {
+  background: #007bff;
+}
+.acao button:hover {
+  background: #0056b3;
+}
+
+.formulario {
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.formulario.active {
+  display: flex;
+}
+
+.modal {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.modal input {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+}
+/* Estilo específico para a tabela da esquerda */
+.lista table {
+  border: 2px solid #007bff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.lista thead {
+  background: #007bff;
+  color: white;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lista tbody tr td {
+  font-weight: bold;
+  font-size: 15px;
+  color: #333;
+  background: #f8f9fa;
+}
